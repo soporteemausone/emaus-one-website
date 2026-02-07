@@ -303,6 +303,7 @@
             <ul class="nav-links">
                 <li><a href="#features">Características</a></li>
                 <li><a href="privacy.html">Privacidad</a></li>
+                <li><a href="#" onclick="checkAccess(); return false;">Archivos de ayuda</a></li>
                 <li><a href="mailto:soporte.emaus.one@gmail.com">Soporte</a></li>
             </ul>
         </nav>
@@ -375,6 +376,7 @@
     <footer>
         <div class="footer-links">
             <a href="privacy.html">Política de Privacidad</a>
+            <a href="#" onclick="checkAccess(); return false;">Archivos de ayuda</a>
             <a href="mailto:soporte.emaus.one@gmail.com">Contacto</a>
             <a href="https://github.com/ChatoDO1972/emaus_one">GitHub</a>
         </div>
@@ -382,5 +384,20 @@
             © 2024-2026 Emaús One. Desarrollado con ❤️ para la comunidad Emaús.
         </p>
     </footer>
+    <script>
+        function checkAccess() {
+            const user = prompt("Ingrese el usuario:");
+            if (user === "servidor") {
+                const pass = prompt("Ingrese la contraseña:");
+                if (pass === "JHR!EVHR!") {
+                    window.location.href = "https://drive.google.com/drive/folders/1Oi_ZR215Zy_BLit99cxhLmKtuovJrHc3?usp=sharing";
+                } else {
+                    alert("Contraseña incorrecta");
+                }
+            } else if (user !== null) {
+                alert("Usuario incorrecto");
+            }
+        }
+    </script>
 </body>
 </html>
